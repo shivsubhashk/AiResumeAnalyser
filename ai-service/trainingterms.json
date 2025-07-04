@@ -1,0 +1,270 @@
+{
+    "Programming Languages": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C",
+        "C++",
+        "C#",
+        "Go",
+        "Kotlin",
+        "Swift",
+        "Ruby",
+        "PHP",
+        "TypeScript",
+        "Rust",
+        "R",
+        "Perl",
+        "MATLAB",
+        "Scala",
+        "Dart"
+    ],
+    "Frameworks & Libraries": {
+        "Backend": [
+            "Spring",
+            "Spring Boot",
+            "Express.js",
+            "Django",
+            "Flask",
+            "FastAPI",
+            "NestJS",
+            "Laravel",
+            ".NET Core"
+        ],
+        "Frontend": [
+            "React",
+            "Angular",
+            "Vue.js",
+            "Svelte",
+            "Next.js",
+            "jQuery",
+            "Bootstrap",
+            "Tailwind CSS"
+        ],
+        "Data Science & ML": [
+            "TensorFlow",
+            "PyTorch",
+            "Scikit-learn",
+            "Keras",
+            "XGBoost",
+            "LightGBM",
+            "Hugging Face Transformers",
+            "NLTK",
+            "SpaCy",
+            "OpenCV"
+        ],
+        "Testing": [
+            "JUnit",
+            "Selenium",
+            "Cypress",
+            "Mocha",
+            "Jest",
+            "PyTest",
+            "Postman",
+            "Karate"
+        ]
+    },
+    "Cloud Platforms": [
+        "AWS",
+        "Azure",
+        "Google Cloud (GCP)",
+        "Heroku",
+        "DigitalOcean",
+        "IBM Cloud",
+        "Oracle Cloud"
+    ],
+    "DevOps & CI/CD Tools": [
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI",
+        "Travis CI",
+        "Ansible",
+        "Terraform",
+        "Helm",
+        "Prometheus",
+        "Grafana"
+    ],
+    "Databases": {
+        "Relational": [
+            "MySQL",
+            "PostgreSQL",
+            "Oracle DB",
+            "SQL Server",
+            "MariaDB"
+        ],
+        "NoSQL": [
+            "MongoDB",
+            "Cassandra",
+            "DynamoDB",
+            "Redis",
+            "CouchDB",
+            "Neo4j",
+            "Firebase Realtime DB",
+            "Elasticsearch"
+        ]
+    },
+    "Operating Systems & Environments": [
+        "Linux",
+        "Unix",
+        "Windows",
+        "macOS",
+        "Ubuntu",
+        "CentOS",
+        "Debian",
+        "Docker",
+        "Vagrant",
+        "WSL"
+    ],
+    "Version Control & Collaboration": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Bitbucket",
+        "SVN",
+        "Mercurial"
+    ],
+    "Machine Learning & NLP": [
+        "GPT",
+        "BERT",
+        "T5",
+        "LLaMA",
+        "Stable Diffusion",
+        "LangChain",
+        "OpenAI API",
+        "Vertex AI",
+        "MLflow",
+        "AutoML",
+        "Hugging Face",
+        "DeepSeek"
+    ],
+    "APIs & Protocols": [
+        "REST",
+        "GraphQL",
+        "gRPC",
+        "SOAP",
+        "WebSockets",
+        "OAuth2",
+        "JWT",
+        "SAML",
+        "OpenAPI (Swagger)",
+        "JSON",
+        "XML"
+    ],
+    "Big Data & Streaming": [
+        "Apache Kafka",
+        "Apache Flink",
+        "Apache Spark",
+        "Hadoop",
+        "Hive",
+        "Airflow",
+        "Databricks",
+        "Dask",
+        "Storm",
+        "NiFi"
+    ],
+    "Analytics & BI Tools": [
+        "Power BI",
+        "Tableau",
+        "Looker",
+        "Superset",
+        "Metabase",
+        "Excel (advanced)",
+        "Google Data Studio"
+    ],
+    "Security & Authorization": [
+        "OAuth2",
+        "JWT",
+        "SSL/TLS",
+        "SAML",
+        "RBAC",
+        "IAM",
+        "MFA",
+        "PKI",
+        "Hashing",
+        "Encryption",
+        "CSRF",
+        "XSS"
+    ],
+    "Containers & Orchestration": [
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "Podman",
+        "OpenShift",
+        "Nomad"
+    ],
+    "Infrastructure & Monitoring": [
+        "Terraform",
+        "Ansible",
+        "Prometheus",
+        "Grafana",
+        "New Relic",
+        "Datadog",
+        "ELK Stack",
+        "Splunk"
+    ],
+    "Project Management & Workflow": [
+        "Agile",
+        "Scrum",
+        "Kanban",
+        "Jira",
+        "Trello",
+        "Confluence",
+        "ClickUp",
+        "Asana"
+    ],
+    "Soft Tags / Resume Sections": [
+        "Work Experience",
+        "Education",
+        "Certifications",
+        "Skills",
+        "Projects",
+        "Achievements",
+        "Publications",
+        "Summary",
+        "Objective"
+    ],
+    "Certifications": [
+        "AWS Certified",
+        "Google Cloud Certified",
+        "Microsoft Azure Fundamentals",
+        "Certified Kubernetes Administrator (CKA)",
+        "PMP",
+        "CISSP",
+        "CEH",
+        "CompTIA"
+    ],
+    "Roles & Job Titles": [
+        "Software Engineer",
+        "Backend Developer",
+        "Full Stack Developer",
+        "Data Scientist",
+        "ML Engineer",
+        "DevOps Engineer",
+        "Cloud Architect",
+        "Product Manager",
+        "QA Tester",
+        "Site Reliability Engineer",
+        "Security Analyst",
+        "Solutions Architect"
+    ],
+    "Resume Action Words": [
+        "Developed",
+        "Designed",
+        "Implemented",
+        "Engineered",
+        "Optimized",
+        "Automated",
+        "Scaled",
+        "Analyzed",
+        "Built",
+        "Integrated",
+        "Led",
+        "Managed",
+        "Deployed",
+        "Refactored",
+        "Researched"
+    ]
+}
