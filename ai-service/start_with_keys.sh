@@ -1,10 +1,10 @@
 #!/bin/bash
 
 # Set API keys for the LLM fallback system
-export ANTHROPIC_API_KEY="***REMOVED***"
+# export ANTHROPIC_API_KEY="your-anthropic-api-key-here"
 
 # Add your HuggingFace API key here (get it from https://huggingface.co/settings/tokens)
-export HUGGINGFACE_API_KEY="***REMOVED***"
+# export HUGGINGFACE_API_KEY="your-huggingface-api-key-here"
 
 # Activate virtual environment and start the service
 source venv/bin/activate

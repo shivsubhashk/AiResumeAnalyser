@@ -17,7 +17,7 @@ def demo_fallback_system():
     print("=" * 60)
     
     # Set up API keys
-    os.environ['ANTHROPIC_API_KEY'] = "***REMOVED***"
+    # os.environ['ANTHROPIC_API_KEY'] = "your-anthropic-api-key-here"
     
     # Add your HuggingFace API key here (get it from https://huggingface.co/settings/tokens)
     # os.environ['HUGGINGFACE_API_KEY'] = "your-huggingface-api-key-here"
